@@ -1,0 +1,5 @@
+.venv/
+__pycache__/
+# assessment data is not redistributed
+data/*.csv
+!data/december_chart_inputs.csv
